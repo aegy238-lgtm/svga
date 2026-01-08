@@ -1,0 +1,8 @@
+{
+  "name": "CloudHub - Premium File Hosting",
+  "description": "A high-performance file uploading and sharing platform similar to Top4Top, featuring user dashboards, direct links, and multi-file support.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
